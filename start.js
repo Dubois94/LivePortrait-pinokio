@@ -8,7 +8,7 @@ module.exports = {
         env: { "PYTORCH_ENABLE_MPS_FALLBACK": "1" },  // Edit this to customize environment variables (see documentation)
         path: "app",                // Edit this to customize the path to start the shell from
         message: [
-          "python app.py",    // Edit with your custom commands
+          "{{gpu === 'nvidia' ? 'python app.py --device cuda' : 'python app.py --device cpu'}}",  // Edit with your custom commands
         ],
         on: [{
           // The regular expression pattern to monitor.

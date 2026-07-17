@@ -28,7 +28,7 @@ module.exports = {
         venv: "env",                // Edit this to customize the venv folder path
         path: "app",                // Edit this to customize the path to start the shell from
         message: [
-           "pip install gradio devicetorch",
+           "pip install gradio",
 	   "{{platform === 'darwin' ? 'pip install onnxruntime-silicon==1.16.3' : null}}",
 	   "{{gpu === 'nvidia' ? 'pip install onnxruntime-gpu==1.18.0' : null}}",
 	   "pip install -r requirements.txt"
